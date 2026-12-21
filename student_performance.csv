@@ -1,0 +1,21 @@
+student_id,name,study_hours,attendance,previous_score,final_score,passed
+ST01,Aisha Sharma,8,95,88,92,Yes
+ST02,Rahul Verma,4,78,70,68,No
+ST03,Meera Nair,10,96,92,95,Yes
+ST04,Arjun Reddy,3,65,60,58,No
+ST05,Priya Patel,7,90,85,88,Yes
+ST06,Karan Singh,5,80,72,74,Yes
+ST07,Neha Kulkarni,6,85,78,81,Yes
+ST08,Vikram Rao,2,60,55,52,No
+ST09,Divya Menon,9,92,90,91,Yes
+ST10,Siddharth Jain,4,75,68,66,No
+ST11,Ananya Iyer,8,70,68,55,No
+ST12,Rohan Gupta,5,72,70,69,Yes
+ST13,Isha Nair,7,91,82,85,Yes
+ST14,Aditya Rao,3,68,62,60,No
+ST15,Kavya Reddy,5,86,60,58,No
+ST16,Manish Tiwari,10,94,91,94,Yes
+ST17,Shreya Bose,5,79,73,75,Yes
+ST18,Nikhil Shah,2,58,50,48,No
+ST19,Tanvi Desai,8,89,86,87,Yes
+ST20,Varun Kapoor,4,74,66,64,No
